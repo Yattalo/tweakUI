@@ -18,8 +18,10 @@ export const baseProviderOptions = {
 
 export const myProvider = customProvider({
   languageModels: {
-    base: google("gemini-2.5-flash"),
-    "theme-generation": google("gemini-2.5-flash"),
-    "prompt-enhancement": google("gemini-2.5-flash"),
+    base: google("gemini-2.0-flash"),
+    "theme-generation": google("gemini-2.0-flash"),
+    "prompt-enhancement": google("gemini-2.0-flash"),
+    "deep-planning": google("gemini-2.0-flash-thinking-exp-01-21"),
+    "visual-verification": google("gemini-2.0-flash"),
   },
 });
