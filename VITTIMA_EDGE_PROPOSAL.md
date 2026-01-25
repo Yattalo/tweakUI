@@ -1,3 +1,5 @@
+> **Status:** Superseded by unified proposal. This document is retained for historical reference only.
+
 # Vittima Edge: Agentic Coding Proposal
 
 This document outlines the proposed features for the "Vittima" release, leveraging the newest advancements in agentic coding from the Gemini 3 and Claude Agent SDKs.
